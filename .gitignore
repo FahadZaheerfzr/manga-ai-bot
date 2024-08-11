@@ -1,8 +1,9 @@
 v1_txt2img_0.png
-.env
 venv/
 .DS_Store
 __pycache__/
 */__pycache__
 error.log
 data/
+config.bat
+node_modules
